@@ -14,3 +14,6 @@ Please contact [uhl@kit.edu](mailto:uhl@kit.edu) for the meeting link.
 ## Communication
 
 Please sign up for the Languages WG [mailing list](https://lists.mpi-forum.org/mailman/listinfo/mpiwg-languages) if you are interested in discussing future languages interfaces for MPI.
+
+## Slides
+Slides of previous talks are available [here](https://github.com/mpiwg-languages/languages-issues/wiki/Slides).
