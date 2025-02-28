@@ -1,7 +1,16 @@
 # MPI Forum Languages WG
 
+## Goals
+
 This working group was created to deal with an apperent need from the community to support C++. We have evidence through surveys of a growing popularity of using MPI from C++ applications. While using the C interface to MPI is possible from C++ the goal is to allow for higher level abstractions which currently are not possible. C++ applications are required to act as a C application towards the MPI implementation which hinders several C++ features.
 
-Since Jan 2025 this working group has been reactivated. Currently we meet **each week Thursday at [10am US Central](https://www.worldtimebuddy.com/?qm=1&lid=6,5,8,2950159&h=8&date=2025-2-19&sln=8-9&hf=1)**. For the meeting link, please contact [uhl@kit.edu](mailto:uhl@kit.edu), and we'll send it to you. 
+## Logistics
+
+Since Jan 2025 this working group has been reactivated and is organized by [Anthony Skjellum](mailto:askjellum@tntech.edu) and [Tim Niklas Uhl](mailto:uhl@kit.edu).
+### Schedule
+- **weekly Thursday [10am US Central](https://www.worldtimebuddy.com/?qm=1&lid=6,5,8,2950159&h=8&date=2025-2-19&sln=8-9&hf=1)**
+Please contact [uhl@kit.edu](mailto:uhl@kit.edu) for the meeting link.
+
+## Communication
 
 Please sign up for the Languages WG [mailing list](https://lists.mpi-forum.org/mailman/listinfo/mpiwg-languages) if you are interested in discussing future languages interfaces for MPI.
