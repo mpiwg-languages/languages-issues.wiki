@@ -8,7 +8,9 @@ This working group was created to deal with an apperent need from the community 
 
 Since Jan 2025 this working group has been reactivated and is organized by [Anthony Skjellum](mailto:askjellum@tntech.edu) and [Tim Niklas Uhl](mailto:uhl@kit.edu).
 ### Schedule
-- **weekly Thursday [10am US Central](https://www.worldtimebuddy.com/?qm=1&lid=6,5,8,2950159&h=8&date=2025-2-19&sln=8-9&hf=1)**
+- **weekly Thursday [10am US Central](https://www.worldtimebuddy.com/?qm=1&lid=6,5,8,2950159&h=8&date=2025-2-19&sln=8-9&hf=1)**.
+
+
 Meeting details are available [here](https://github.com/mpiwg-languages/mpi-standard/wiki/Meeting-Details). If you don't have access to this page, please contact [uhl@kit.edu](mailto:uhl@kit.edu) with your GitHub handle.
 
 ## News
