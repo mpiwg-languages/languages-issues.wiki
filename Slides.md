@@ -13,3 +13,7 @@
   * 2025-03-20
   * [Slides](https://github.com/user-attachments/files/19385849/mpl-subset-updates.pdf), [Paper](https://doi.org/10.1109/ExaMPI54564.2021.00009)
   * GitHub: https://github.com/mpi-advance/mpl-subset
+* John Biddiscombe. _MPI and std::execution (the C++ 26 async API)_
+  * 2025-10-09
+  * [Slides](https://github.com/user-attachments/files/22927528/MPI-and-std-execution.pdf)
+
