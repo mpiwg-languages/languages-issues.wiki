@@ -13,7 +13,7 @@ Since Jan 2025 this working group has been reactivated and is organized by [Anth
 You can subscribe to the following calendar to stay up to date with our meeting schedule and agenda:
 https://calendar.google.com/calendar/ical/26570605ba52010c17ba01c82b6f083244dbeda5880b8871173df4eab954ea28%40group.calendar.google.com/public/basic.ics
 
-Meeting details are available [here](https://github.com/mpiwg-languages/mpi-standard/wiki/Meeting-Details). If you don't have access to this page, please contact [uhl@kit.edu](mailto:uhl@kit.edu) with your GitHub handle.
+Meeting details and recordings are available [here](https://github.com/mpiwg-languages/mpi-standard/wiki/Meeting-Details). If you don't have access to this page, please contact [uhl@kit.edu](mailto:uhl@kit.edu) with your GitHub handle.
 
 ## News
 
