@@ -17,3 +17,4 @@
   * 2025-10-09
   * [Slides](https://github.com/user-attachments/files/22927528/MPI-and-std-execution.pdf)
 
+You can find a link to the recordings [here](https://github.com/mpiwg-languages/mpi-standard/wiki/Meeting-Details)
