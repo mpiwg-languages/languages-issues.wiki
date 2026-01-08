@@ -4,3 +4,9 @@ Examples
 - https://github.com/dabrommer/kamping/blob/feature/mdspan_adapter/examples/usage/alltoallv_adapter_example.cpp
 
 # RMA
+
+https://github.com/llnl/b-mpi3/tree/master/include/mpi3/rma
+
+# NCCL
+
+https://github.com/llnl/b-mpi3/tree/master/include/mpi3/nccl
