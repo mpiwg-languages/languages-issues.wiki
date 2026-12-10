@@ -18,15 +18,12 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-lan
 ## News
 
 
-> [!NOTE]
-> The next meeting will be on Oct 30 2025. Agenda: EuroMPI wrap-up.
-
 > [!IMPORTANT]
 > The meeting link has changed, please the see refer to the details above and contact [uhl@kit.edu](mailto:uhl@kit.edu) if you cannot access the meeting information.
 
 ## Communication
 
-Please sign up for the Languages WG [mailing list](https://lists.mpi-forum.org/mailman/listinfo/mpiwg-languages) if you are interested in discussing future languages interfaces for MPI. We will post about upcoming talks there.
+Please sign up for the Languages WG [mailing list](https://lists.mpi-forum.org/mailman/listinfo/mpiwg-languages) if you are interested in discussing future languages interfaces for MPI. We will post about upcoming discussions and talks there.
 
 ## Slides
 Slides of previous talks are available [here](https://github.com/mpiwg-languages/languages-issues/wiki/Slides).
